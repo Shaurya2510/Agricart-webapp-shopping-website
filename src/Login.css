@@ -1,0 +1,81 @@
+.login {
+    background-color: #f7f7f7;
+    border: 1px solid green;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.login .logo {
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.login .logo img {
+    width: 150px;
+    height: auto;
+
+}
+
+.login h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: green;
+
+}
+
+.login input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid green;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.login button {
+    width: 100%;
+    padding: 12px;
+    background-color: green;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login button:hover {
+    background-color: #0056b3;
+}
+
+.login p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.login button.switch {
+    background-color: transparent;
+    color: #007bff;
+    border: none;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.login button.switch:hover {
+    text-decoration: none;
+}
+
+.login .error {
+    color: #ff3333;
+    margin-top: 10px;
+}
